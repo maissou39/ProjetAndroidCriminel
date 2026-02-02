@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_margin="16dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Titre incident"/>
+
+    <EditText
+        android:id="@+id/et_titre_crime"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Saisir un titre pour cet incident."
+        android:inputType="text"
+        android:importantForAutofill="no"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Détails incident"/>
+
+    <Button
+        android:id="@+id/btn_date_crime"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        tools:text="Date incident"/>
+
+    <CheckBox
+        android:id="@+id/cb_crime_resolu"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Résolu ?"/>
+
+</LinearLayout>
